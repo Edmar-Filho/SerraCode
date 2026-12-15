@@ -1,3 +1,9 @@
+/*
+Edmar Filho
+Maria Silva
+Iara Moreira
+*/
+
 # Sistema de Estacionamento Serra
 
 Este pacote controla as vagas e os registros de entrada e saída do estacionamento.
